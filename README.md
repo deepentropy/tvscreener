@@ -1,30 +1,25 @@
 # tvscreener has been discontinued
 
-On 30/11/2026, DeepEntropy received a cease-and-desist notice from TradingView, Inc. about this
-repository and the `tvscreener` PyPI package. The notice states that the library breaches
-TradingView's Terms of Use (automated access to its screener and data-feed endpoints, and a
-published dataset of screener fields) and that the project's name, description and logo used
-the TRADINGVIEW trade mark. It asks for the software to be removed from public access.
+On November 30, 2026, DeepEntropy received a cease-and-desist notice from TradingView, Inc. concerning the `tvscreener` repository and PyPI package.
 
-What has been done:
+The notice alleges breaches of TradingView's Terms of Use and unauthorized use of its trademarks.
 
-- The source code, releases and the Code Generator site are no longer public.
-- All earlier versions were removed from PyPI. Version 1.0.0 only contains this notice.
-- Development has stopped.
+Following this notice:
 
-Forks published by other users are not under DeepEntropy's control.
+- The original source code, releases and Code Generator site are no longer publicly available.
+- All earlier versions have been removed from PyPI. Version 1.0.0 contains only a discontinuation notice.
+- Development and distribution of the software have stopped.
 
-Thank you to everyone who used tvscreener, reported issues and contributed.
+Forks published by independent third parties are not under DeepEntropy's control.
 
-## Looking for a screener?
+Thank you to everyone who used tvscreener, reported issues and contributed to the project over the years.
 
-[OpenTrader](https://github.com/deepentropy/opentrader) is a free, open-source charting app for
-Windows, macOS and Linux, with a built-in US stock screener on its own market data (no
-TradingView data). Coding agents (Claude Code, Codex, Cursor, …) can use it through MCP: screen
-the market, save screens, manage watchlists, as tvscreener's MCP server did.
+## Other projects
 
-Download: [opentrader.markets](https://opentrader.markets)
+DeepEntropy continues to develop [OpenTrader](https://github.com/deepentropy/opentrader), a separate, free and open-source desktop trading platform for Windows, macOS and Linux.
 
-Used tvscreener from Python or an agent? Describe your workflow in an
-[OpenTrader issue](https://github.com/deepentropy/opentrader/issues): a similar approach can be
-built there.
+OpenTrader provides advanced charting, US stock screening, backtesting and MCP integration. Its operational market data is sourced independently of TradingView.
+
+Learn more: [opentrader.markets](https://opentrader.markets)
+
+Feedback and contributions are welcome.
