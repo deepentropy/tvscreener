@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tvscreener"
+version = "1.0.0"
+description = "Discontinued after a legal notice. See README."
+readme = "README.md"
+authors = [{ name = "DeepEntropy" }]
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Development Status :: 7 - Inactive",
+    "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://github.com/deepentropy/tvscreener"
+Alternative = "https://opentrader.markets"
+
+[tool.setuptools]
+packages = ["tvscreener"]
